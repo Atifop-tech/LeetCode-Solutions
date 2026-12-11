@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2974-minimum-number-game](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2974-minimum-number-game) |
 | [3012-minimize-length-of-array-using-operations](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3012-minimize-length-of-array-using-operations) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3153-sum-of-digit-differences-of-all-pairs](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3153-sum-of-digit-differences-of-all-pairs) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3180-maximum-total-reward-using-operations-i](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3180-maximum-total-reward-using-operations-i) |
 | [3206-alternating-groups-i](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3206-alternating-groups-i) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2457-minimum-addition-to-make-integer-beautiful](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2457-minimum-addition-to-make-integer-beautiful) |
 | [2582-pass-the-pillow](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2582-pass-the-pillow) |
 | [3012-minimize-length-of-array-using-operations](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3012-minimize-length-of-array-using-operations) |
+| [3153-sum-of-digit-differences-of-all-pairs](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3153-sum-of-digit-differences-of-all-pairs) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2540-minimum-common-value](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2540-minimum-common-value) |
 | [2747-count-zero-request-servers](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2747-count-zero-request-servers) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3153-sum-of-digit-differences-of-all-pairs](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3153-sum-of-digit-differences-of-all-pairs) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Knapsack Problem
@@ -286,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1854-maximum-population-year](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1854-maximum-population-year) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2833-furthest-point-from-origin](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2833-furthest-point-from-origin) |
+| [3153-sum-of-digit-differences-of-all-pairs](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3153-sum-of-digit-differences-of-all-pairs) |
 | [4006-count-valid-prefixes](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/4006-count-valid-prefixes) |
 ## Monotonic Stack
 |  |
