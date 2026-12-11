@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [0467-unique-substrings-in-wraparound-string](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0467-unique-substrings-in-wraparound-string) |
 | [0880-decoded-string-at-index](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0880-decoded-string-at-index) |
 | [1202-smallest-string-with-swaps](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0085-maximal-rectangle) |
+| [0402-remove-k-digits](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [0880-decoded-string-at-index](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0880-decoded-string-at-index) |
 | [1598-crawler-log-folder](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1598-crawler-log-folder) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -249,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2457-minimum-addition-to-make-integer-beautiful](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2457-minimum-addition-to-make-integer-beautiful) |
@@ -286,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0085-maximal-rectangle) |
+| [0402-remove-k-digits](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 ## Binary Search
 |  |
 | ------- |
