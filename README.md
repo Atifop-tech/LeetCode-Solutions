@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3701-compute-alternating-sum](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3701-compute-alternating-sum) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3925-concatenate-array-with-reverse](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3925-concatenate-array-with-reverse) |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/4052-cyclically-shift-rows-and-columns) |
 ## Two Pointers
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2540-minimum-common-value](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2540-minimum-common-value) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
