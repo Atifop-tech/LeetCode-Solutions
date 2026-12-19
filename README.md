@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2119-a-number-after-a-double-reversal](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2457-minimum-addition-to-make-integer-beautiful](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2457-minimum-addition-to-make-integer-beautiful) |
 | [2582-pass-the-pillow](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2582-pass-the-pillow) |
+| [2843-count-symmetric-integers](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2843-count-symmetric-integers) |
 | [3012-minimize-length-of-array-using-operations](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3012-minimize-length-of-array-using-operations) |
 | [3153-sum-of-digit-differences-of-all-pairs](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3153-sum-of-digit-differences-of-all-pairs) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2367-number-of-arithmetic-triplets](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2367-number-of-arithmetic-triplets) |
+| [2843-count-symmetric-integers](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2843-count-symmetric-integers) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 ## Prefix Sum
 |  |
