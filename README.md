@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3925-concatenate-array-with-reverse](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3925-concatenate-array-with-reverse) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
+| [4038-count-integers-appearing-in-a-single-block](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/4038-count-integers-appearing-in-a-single-block) |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/4052-cyclically-shift-rows-and-columns) |
 | [4100-minimum-cost-path-with-even-xor-parity](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/4100-minimum-cost-path-with-even-xor-parity) |
 ## String
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3153-sum-of-digit-differences-of-all-pairs](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3153-sum-of-digit-differences-of-all-pairs) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
+| [4038-count-integers-appearing-in-a-single-block](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2833-furthest-point-from-origin](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2833-furthest-point-from-origin) |
 | [3153-sum-of-digit-differences-of-all-pairs](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3153-sum-of-digit-differences-of-all-pairs) |
 | [4006-count-valid-prefixes](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/4006-count-valid-prefixes) |
+| [4038-count-integers-appearing-in-a-single-block](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Monotonic Stack
 |  |
 | ------- |
