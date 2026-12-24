@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1992-find-all-groups-of-farmland](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+| [2190-most-frequent-number-following-key-in-an-array](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2210-count-hills-and-valleys-in-an-array) |
 | [2246-longest-path-with-different-adjacent-characters](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2246-longest-path-with-different-adjacent-characters) |
 | [2295-replace-elements-in-an-array](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1817-finding-the-users-active-minutes](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1817-finding-the-users-active-minutes) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2190-most-frequent-number-following-key-in-an-array](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2341-maximum-number-of-pairs-in-array) |
@@ -336,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1267-count-servers-that-communicate) |
 | [1854-maximum-population-year](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1854-maximum-population-year) |
+| [2190-most-frequent-number-following-key-in-an-array](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2833-furthest-point-from-origin](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2833-furthest-point-from-origin) |
 | [3153-sum-of-digit-differences-of-all-pairs](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/3153-sum-of-digit-differences-of-all-pairs) |
