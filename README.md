@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0454-4sum-ii](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0454-4sum-ii) |
 | [0494-target-sum](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0494-target-sum) |
+| [0804-unique-morse-code-words](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0804-unique-morse-code-words) |
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [0905-sort-array-by-parity](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0941-valid-mountain-array](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0941-valid-mountain-array) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [0467-unique-substrings-in-wraparound-string](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0467-unique-substrings-in-wraparound-string) |
 | [0777-swap-adjacent-in-lr-string](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0777-swap-adjacent-in-lr-string) |
+| [0804-unique-morse-code-words](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0804-unique-morse-code-words) |
 | [0880-decoded-string-at-index](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0880-decoded-string-at-index) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1202-smallest-string-with-swaps](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0454-4sum-ii](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0454-4sum-ii) |
+| [0804-unique-morse-code-words](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0804-unique-morse-code-words) |
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [1027-longest-arithmetic-subsequence](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1202-smallest-string-with-swaps](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
