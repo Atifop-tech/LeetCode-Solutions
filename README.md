@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1560-most-visited-sector-in-a-circular-track](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1560-most-visited-sector-in-a-circular-track) |
 | [1572-matrix-diagonal-sum](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1598-crawler-log-folder](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1598-crawler-log-folder) |
 | [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1560-most-visited-sector-in-a-circular-track](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1560-most-visited-sector-in-a-circular-track) |
 | [1929-concatenation-of-array](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2138-divide-a-string-into-groups-of-size-k](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/2138-divide-a-string-into-groups-of-size-k) |
