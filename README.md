@@ -393,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [1004-max-consecutive-ones-iii](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1027-longest-arithmetic-subsequence](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1201-ugly-number-iii](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
@@ -484,4 +485,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Atifop-tech/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
